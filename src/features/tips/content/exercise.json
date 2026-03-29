@@ -1,0 +1,22 @@
+{
+  "tips": [
+    {
+      "id": "e1",
+      "title": "Gentle movement",
+      "body": "Light walks, stretching, or yoga can feel supportive when energy is lower.",
+      "phases": ["menstrual"]
+    },
+    {
+      "id": "e2",
+      "title": "Build gradually",
+      "body": "If it feels good, gradually increase intensity as your energy rises in the follicular phase.",
+      "phases": ["follicular"]
+    },
+    {
+      "id": "e3",
+      "title": "Listen to your body",
+      "body": "Swap high-impact sessions for mobility or strength at a comfortable pace whenever you need it.",
+      "phases": ["luteal", "menstrual"]
+    }
+  ]
+}

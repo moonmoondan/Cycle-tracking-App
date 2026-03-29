@@ -1,0 +1,22 @@
+{
+  "tips": [
+    {
+      "id": "p1",
+      "title": "Practical support",
+      "body": "Offer to handle a chore or meal without being asked when energy may be lower.",
+      "phases": ["menstrual", "luteal"]
+    },
+    {
+      "id": "p2",
+      "title": "Check in gently",
+      "body": "A simple \"How are you feeling today?\" without pushing for details can help them feel seen.",
+      "phases": ["follicular", "ovulatory", "luteal", "menstrual"]
+    },
+    {
+      "id": "p3",
+      "title": "Respect boundaries",
+      "body": "If they need rest or alone time, support that choice without taking it personally.",
+      "phases": ["luteal", "menstrual"]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "tips": [
+    {
+      "id": "n1",
+      "title": "Iron-rich foods",
+      "body": "During menstruation, include leafy greens, legumes, and lean meat if you eat them to support iron intake.",
+      "phases": ["menstrual"]
+    },
+    {
+      "id": "n2",
+      "title": "Balanced meals",
+      "body": "Stable energy often comes from pairing protein, fiber, and healthy fats across meals.",
+      "phases": ["follicular", "luteal"]
+    },
+    {
+      "id": "n3",
+      "title": "Magnesium sources",
+      "body": "Nuts, seeds, and whole grains can be gentle options when you want extra magnesium in your routine.",
+      "phases": ["luteal"]
+    }
+  ]
+}
